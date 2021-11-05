@@ -12,4 +12,4 @@ Imps are surprisingly, relatively dangerous for what they are. Their spawn frequ
 Imps have the same weaknesses as other [[Demons|Demon]], along with a weakness to water, being fire-based. They will be quickly killed if doused. Alternatively, they can easily be killed with a bow, as it is easier to use one to hit their small hitbox.
 
 ## Drops
-Imps drop 0-2 [[Brimscales|Brimscale]].
+Imps drop 0-2 [[Brimscales|Brimscale]], and 1 [[Hectoplasma]].
