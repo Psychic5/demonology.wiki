@@ -4,7 +4,7 @@
 * [[Holy Water]]
 * [[Hallowed Necklace]]
 
-**Demons**
+**[[Demons|Demon]]**
 * [[Imp]]
 * [[Sinkubus]]
 * [[Yhara]]
